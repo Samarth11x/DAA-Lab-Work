@@ -1,6 +1,6 @@
 #include<stdio.h>
 
-int mian(){
+int main(){
 
     int i, j, n, no, k;
     int a[50], frame[10];
