@@ -5,34 +5,35 @@ Each algorithm is kept in its own file with a clear algorithm name.
 
 ## Python Algorithms
 
-- `linear_search.py`
-- `binary_search.py`
-- `bubble_sort.py`
-- `selection_sort.py`
-- `insertion_sort.py`
-- `merge_sort.py`
-- `quick_sort.py`
-- `breadth_first_search.py`
-- `depth_first_search.py`
-- `dijkstra.py`
-- `knapsack_01.py`
-- `fibonacci_dp.py`
+- `Python/linear_search.py`
+- `Python/binary_search.py`
+- `Python/bubble_sort.py`
+- `Python/selection_sort.py`
+- `Python/insertion_sort.py`
+- `Python/merge_sort.py`
+- `Python/quick_sort.py`
+- `Python/breadth_first_search.py`
+- `Python/depth_first_search.py`
+- `Python/dijkstra.py`
+- `Python/knapsack_01.py`
+- `Python/fibonacci_dp.py`
+- `Python/c3.py`
 
 ## C/C++ Algorithms
 
-- `boyer_moore.cpp`
-- `horspool_algorithm.cpp`
-- `merge_sort_cpp.cpp`
-- `prims_algorithm.cpp`
-- `fake_coin.cpp`
-- `fifo_page_replacement.c`
-- `iteration_example.cpp`
-- `topological_sort.cpp`
+- `CPP/boyer_moore.cpp`
+- `CPP/horspool_algorithm.cpp`
+- `CPP/merge_sort_cpp.cpp`
+- `CPP/prims_algorithm.cpp`
+- `CPP/fake_coin.cpp`
+- `CPP/fifo_page_replacement.c`
+- `CPP/iteration_example.cpp`
+- `CPP/topological_sort.cpp`
 
 ## Run Examples
 
 ```bash
-python linear_search.py
-python merge_sort.py
-python dijkstra.py
+python Python/linear_search.py
+python Python/merge_sort.py
+python Python/dijkstra.py
 ```
